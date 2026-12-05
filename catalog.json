@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-26",
+ "updated": "2026-12-04",
  "languages": [
   {
    "id": "es",
@@ -43,7 +43,7 @@
    "course": "Spanish 101",
    "part": 1,
    "title": "Spanish 101 · Part 1",
-   "version": 3,
+   "version": 4,
    "free": true,
    "chapters": [
     "Chapter 1: The Sounds of Spanish",
@@ -52,18 +52,18 @@
    ],
    "lessons": 20,
    "sizes": {
-    "core": 2860620,
-    "US/Aoede": 3032220,
-    "US/Kore": 3252780,
-    "US/Charon": 3064380,
-    "US/Orus": 3015180,
-    "ES/Aoede": 2991780,
-    "ES/Kore": 2306820,
-    "ES/Charon": 3197580,
-    "ES/Orus": 2835780
+    "core": 2861177,
+    "US/Aoede": 3063528,
+    "US/Kore": 3286008,
+    "US/Charon": 3103968,
+    "US/Orus": 3042528,
+    "ES/Aoede": 3020568,
+    "ES/Kore": 2326608,
+    "ES/Charon": 3230328,
+    "ES/Orus": 2860608
    },
    "desc": "Chapters 1 to 3. Sounds, meeting people, numbers, time, school and your week.",
-   "path": "spanish-101-p1/v3/"
+   "path": "spanish-101-p1/v4/"
   },
   {
    "id": "spanish-101-p2",
