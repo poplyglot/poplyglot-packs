@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "languages": [
   {
    "id": "es",
@@ -43,7 +43,7 @@
    "course": "Spanish 101",
    "part": 1,
    "title": "Spanish 101 · Part 1",
-   "version": 4,
+   "version": 5,
    "free": true,
    "chapters": [
     "Chapter 1: The Sounds of Spanish",
@@ -52,18 +52,20 @@
    ],
    "lessons": 20,
    "sizes": {
-    "core": 2861177,
-    "US/Aoede": 3063528,
-    "US/Kore": 3286008,
-    "US/Charon": 3103968,
-    "US/Orus": 3042528,
-    "ES/Aoede": 3020568,
-    "ES/Kore": 2326608,
-    "ES/Charon": 3230328,
-    "ES/Orus": 2860608
+    "core": 2864846,
+    "US/Aoede": 3103112,
+    "US/Kore": 3324872,
+    "US/Charon": 3141392,
+    "US/Orus": 3081392,
+    "ES/Aoede": 3058832,
+    "ES/Kore": 2363912,
+    "ES/Charon": 3271592,
+    "ES/Orus": 2894072
    },
    "desc": "Chapters 1 to 3. Sounds, meeting people, numbers, time, school and your week.",
-   "path": "spanish-101-p1/v4/"
+   "path": "spanish-101-p1/v5/",
+   "checkpoints": 4,
+   "extras": 3
   },
   {
    "id": "spanish-101-p2",
@@ -90,7 +92,9 @@
     "ES/Charon": 3084620,
     "ES/Orus": 2868932
    },
-   "desc": "Chapters 4 to 6. Family, free time, getting around, weather, feelings and trips. Plus Ana's storybook and the past-tense peek."
+   "desc": "Chapters 4 to 6. Family, free time, getting around, weather, feelings and trips. Plus Ana's storybook and the past-tense peek.",
+   "checkpoints": 3,
+   "extras": 6
   }
  ],
  "plusGateway": null
