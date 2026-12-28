@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-28",
  "languages": [
   {
    "id": "es",
@@ -10,7 +10,7 @@
    "courses": [
     {
      "id": "spanish-101",
-     "title": "Spanish 101",
+     "title": "Foundations",
      "parts": [
       "spanish-101-p1",
       "spanish-101-p2"
@@ -18,7 +18,7 @@
     },
     {
      "id": "spanish-102",
-     "title": "Spanish 102",
+     "title": "More Spanish",
      "soon": true
     }
    ]
@@ -40,9 +40,9 @@
   {
    "id": "spanish-101-p1",
    "lang": "es",
-   "course": "Spanish 101",
+   "course": "Foundations",
    "part": 1,
-   "title": "Spanish 101 · Part 1",
+   "title": "Foundations · Part 1",
    "version": 9,
    "free": true,
    "chapters": [
@@ -70,10 +70,10 @@
   {
    "id": "spanish-101-p2",
    "lang": "es",
-   "course": "Spanish 101",
+   "course": "Foundations",
    "part": 2,
-   "title": "Spanish 101 · Part 2",
-   "version": 3,
+   "title": "Foundations · Part 2",
+   "version": 4,
    "free": false,
    "chapters": [
     "Chapter 4: Family and Describing People",
@@ -82,7 +82,7 @@
    ],
    "lessons": 20,
    "sizes": {
-    "core": 4200253,
+    "core": 4200304,
     "US/Aoede": 3036284,
     "US/Kore": 3245420,
     "US/Charon": 3143660,
