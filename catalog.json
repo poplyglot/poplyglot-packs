@@ -73,28 +73,28 @@
    "course": "Foundations",
    "part": 2,
    "title": "Foundations · Part 2",
-   "version": 4,
+   "version": 5,
    "free": false,
    "chapters": [
     "Chapter 4: Family and Describing People",
     "Chapter 5: Free Time and Around Town",
     "Chapter 6: Weather, Feelings and Trips"
    ],
-   "lessons": 20,
+   "lessons": 24,
    "sizes": {
-    "core": 4200304,
-    "US/Aoede": 3036284,
-    "US/Kore": 3245420,
-    "US/Charon": 3143660,
-    "US/Orus": 3021020,
-    "ES/Aoede": 2924804,
-    "ES/Kore": 2329580,
-    "ES/Charon": 3084620,
-    "ES/Orus": 2868932
+    "core": 4248472,
+    "US/Aoede": 3219736,
+    "US/Kore": 3413656,
+    "US/Charon": 3265936,
+    "US/Orus": 3186976,
+    "ES/Aoede": 3105976,
+    "ES/Kore": 2523616,
+    "ES/Charon": 3250576,
+    "ES/Orus": 3016216
    },
    "desc": "Chapters 4 to 6. Family, free time, getting around, weather, feelings and trips. Plus Ana's storybook and the past-tense peek.",
    "checkpoints": 3,
-   "extras": 6
+   "extras": 5
   }
  ],
  "plusGateway": null
