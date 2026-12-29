@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "languages": [
   {
    "id": "es",
@@ -43,7 +43,7 @@
    "course": "Foundations",
    "part": 1,
    "title": "Foundations · Part 1",
-   "version": 10,
+   "version": 11,
    "free": true,
    "chapters": [
     "Chapter 1: The Sounds of Spanish",
@@ -53,17 +53,17 @@
    "lessons": 20,
    "sizes": {
     "core": 2875471,
-    "US/Aoede": 3183952,
-    "US/Kore": 3414592,
-    "US/Charon": 3212272,
-    "US/Orus": 3158272,
-    "ES/Aoede": 3137152,
-    "ES/Kore": 2434192,
-    "ES/Charon": 3358672,
-    "ES/Orus": 2974552
+    "US/Aoede": 3193672,
+    "US/Kore": 3426112,
+    "US/Charon": 3224152,
+    "US/Orus": 3183592,
+    "ES/Aoede": 3157072,
+    "ES/Kore": 2469952,
+    "ES/Charon": 3370672,
+    "ES/Orus": 3004912
    },
    "desc": "Chapters 1 to 3. Sounds, meeting people, numbers, time, school and your week.",
-   "path": "spanish-101-p1/v10/",
+   "path": "spanish-101-p1/v11/",
    "checkpoints": 4,
    "extras": 5
   },
