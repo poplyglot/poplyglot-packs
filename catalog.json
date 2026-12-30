@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "languages": [
   {
    "id": "es",
@@ -97,5 +97,489 @@
    "extras": 5
   }
  ],
- "plusGateway": null
+ "plusGateway": null,
+ "courseMap": {
+  "version": 1,
+  "groups": [
+   {
+    "id": "first-year",
+    "title": "First-year Spanish",
+    "label": "Included in Poplyglot Plus",
+    "tone": "plus"
+   },
+   {
+    "id": "second-year",
+    "title": "Second-year Spanish",
+    "label": "Coming later",
+    "tone": "later"
+   }
+  ],
+  "courses": [
+   {
+    "id": "spanish-101",
+    "lang": "es",
+    "title": "Foundations",
+    "group": "first-year",
+    "tier": "plus",
+    "status": "live",
+    "description": "Start speaking with everyday words and simple sentences.",
+    "parts": [
+     {
+      "id": "spanish-101-p1",
+      "number": 1,
+      "title": "Foundations · Part 1",
+      "status": "live",
+      "description": "Chapters 1 to 3. Sounds, meeting people, numbers, time, school and your week.",
+      "version": 14,
+      "download": {
+       "sizes": {
+        "core": 2902197,
+        "US/Aoede": 3514496,
+        "US/Kore": 3726656,
+        "US/Charon": 3521456,
+        "US/Orus": 3480176,
+        "ES/Aoede": 3451616,
+        "ES/Kore": 2789576,
+        "ES/Charon": 3671216,
+        "ES/Orus": 3286736
+       },
+       "path": "spanish-101-p1/v14/"
+      },
+      "chapters": [
+       {
+        "id": 1,
+        "title": "The Sounds of Spanish",
+        "access": "free",
+        "freePreview": {
+         "lessonId": "1.1",
+         "levels": [
+          2,
+          3
+         ]
+        },
+        "lessons": [
+         {
+          "id": "1.1",
+          "title": "The Spanish Alphabet"
+         },
+         {
+          "id": "1.2",
+          "title": "Letters That Act Differently"
+         },
+         {
+          "id": "1.3",
+          "title": "The Rolled R and Friends"
+         },
+         {
+          "id": "1.4",
+          "title": "Stress and Accent Marks"
+         },
+         {
+          "id": "1.5",
+          "title": "¿Questions? ¡Wow!"
+         },
+         {
+          "id": "1.6",
+          "title": "Words You Already Know"
+         },
+         {
+          "id": "1.A",
+          "title": "Optional: Spain vs Latin America",
+          "optional": true
+         }
+        ],
+        "checkpoints": [
+         {
+          "id": "CP1",
+          "title": "Checkpoint: Listen & Pop / See & Pop",
+          "scope": "chapter"
+         }
+        ]
+       },
+       {
+        "id": 2,
+        "title": "¡Hola! Meeting People",
+        "access": "inherit",
+        "lessons": [
+         {
+          "id": "2.1",
+          "title": "Greetings and Goodbyes"
+         },
+         {
+          "id": "2.2",
+          "title": "Tú or Usted?"
+         },
+         {
+          "id": "2.3",
+          "title": "I Am, You Are: Ser"
+         },
+         {
+          "id": "2.4",
+          "title": "El, La, Un, Una"
+         },
+         {
+          "id": "2.5",
+          "title": "More Than One"
+         },
+         {
+          "id": "2.6",
+          "title": "Numbers 0 to 30"
+         },
+         {
+          "id": "2.7",
+          "title": "What Time Is It?"
+         },
+         {
+          "id": "2.8",
+          "title": "Survival Spanish"
+         },
+         {
+          "id": "2.A",
+          "title": "Optional: Classroom Spanish",
+          "optional": true
+         },
+         {
+          "id": "2.B",
+          "title": "Optional: El or la? Pop round",
+          "optional": true
+         }
+        ],
+        "checkpoints": [
+         {
+          "id": "CP2",
+          "title": "Chapter Checkpoint: Listen and Pick",
+          "scope": "chapter"
+         }
+        ]
+       },
+       {
+        "id": 3,
+        "title": "At School and My Week",
+        "access": "inherit",
+        "lessons": [
+         {
+          "id": "3.1",
+          "title": "In the Classroom"
+         },
+         {
+          "id": "3.2",
+          "title": "Days of the Week"
+         },
+         {
+          "id": "3.3",
+          "title": "Action Words: -ar Verbs"
+         },
+         {
+          "id": "3.4",
+          "title": "I Like It: Me Gusta"
+         },
+         {
+          "id": "3.5",
+          "title": "Asking Questions and Saying No"
+         },
+         {
+          "id": "3.6",
+          "title": "Where and How: Estar"
+         },
+         {
+          "id": "3.7",
+          "title": "Numbers 31 and Up"
+         },
+         {
+          "id": "3.A",
+          "title": "Optional: Café Spanish",
+          "optional": true
+         },
+         {
+          "id": "3.B",
+          "title": "Optional: El or la? Pop round",
+          "optional": true
+         }
+        ],
+        "checkpoints": [
+         {
+          "id": "CP3",
+          "title": "Chapter Checkpoint: Listen and Pick",
+          "scope": "chapter"
+         },
+         {
+          "id": "P1CP",
+          "title": "Part 1 Checkpoint: Listen and Pick",
+          "scope": "part"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "spanish-101-p2",
+      "number": 2,
+      "title": "Foundations · Part 2",
+      "status": "live",
+      "description": "Chapters 4 to 6. Family, free time, getting around, weather, feelings and trips. Plus Ana's storybook and the past-tense peek.",
+      "version": 5,
+      "download": {
+       "sizes": {
+        "core": 4248472,
+        "US/Aoede": 3219736,
+        "US/Kore": 3413656,
+        "US/Charon": 3265936,
+        "US/Orus": 3186976,
+        "ES/Aoede": 3105976,
+        "ES/Kore": 2523616,
+        "ES/Charon": 3250576,
+        "ES/Orus": 3016216
+       }
+      },
+      "chapters": [
+       {
+        "id": 4,
+        "title": "Family and Describing People",
+        "access": "inherit",
+        "lessons": [
+         {
+          "id": "4.1",
+          "title": "My Family"
+         },
+         {
+          "id": "4.2",
+          "title": "To Have: Tener"
+         },
+         {
+          "id": "4.3",
+          "title": "Describing People"
+         },
+         {
+          "id": "4.4",
+          "title": "My, Your, Our"
+         },
+         {
+          "id": "4.5",
+          "title": "Action Words: -er and -ir Verbs"
+         },
+         {
+          "id": "4.6",
+          "title": "My Home"
+         },
+         {
+          "id": "4.7",
+          "title": "Colors"
+         },
+         {
+          "id": "4.8",
+          "title": "Clothing"
+         },
+         {
+          "id": "4.A",
+          "title": "Optional: Spanish Names",
+          "optional": true
+         },
+         {
+          "id": "4.B",
+          "title": "Optional: Pronunciation Traps",
+          "optional": true
+         }
+        ],
+        "checkpoints": [
+         {
+          "id": "CP4",
+          "title": "Chapter Checkpoint: Listen and Pick",
+          "scope": "chapter"
+         }
+        ]
+       },
+       {
+        "id": 5,
+        "title": "Free Time and Around Town",
+        "access": "inherit",
+        "lessons": [
+         {
+          "id": "5.1",
+          "title": "Places Around Town"
+         },
+         {
+          "id": "5.2",
+          "title": "Going Places: Ir"
+         },
+         {
+          "id": "5.3",
+          "title": "Making Plans: Ir a + Verb"
+         },
+         {
+          "id": "5.4",
+          "title": "Free Time and Sports"
+         },
+         {
+          "id": "5.5",
+          "title": "Verbs That Change Inside"
+         },
+         {
+          "id": "5.6",
+          "title": "Odd Yo Forms"
+         },
+         {
+          "id": "5.7",
+          "title": "Getting Around"
+         },
+         {
+          "id": "5.8",
+          "title": "Food and Meals"
+         },
+         {
+          "id": "5.A",
+          "title": "Saber or Conocer?"
+         },
+         {
+          "id": "5.B",
+          "title": "Optional: Reading Signs",
+          "optional": true
+         }
+        ],
+        "checkpoints": [
+         {
+          "id": "CP5",
+          "title": "Chapter Checkpoint: Listen and Pick",
+          "scope": "chapter"
+         }
+        ]
+       },
+       {
+        "id": 6,
+        "title": "Weather, Feelings and Trips",
+        "access": "inherit",
+        "lessons": [
+         {
+          "id": "6.1",
+          "title": "Months and Dates"
+         },
+         {
+          "id": "6.2",
+          "title": "What's the Weather Like?"
+         },
+         {
+          "id": "6.3",
+          "title": "How I Feel: Estar + Feelings"
+         },
+         {
+          "id": "6.4",
+          "title": "Right Now: The -ing Form"
+         },
+         {
+          "id": "6.5",
+          "title": "Ser or Estar?"
+         },
+         {
+          "id": "6.6",
+          "title": "It and Them: Lo, La, Los, Las"
+         },
+         {
+          "id": "6.7",
+          "title": "Taking a Trip"
+         },
+         {
+          "id": "6.A",
+          "title": "Optional: Sayings and Proverbs",
+          "optional": true
+         },
+         {
+          "id": "PEEK",
+          "title": "Optional: A Peek at the Past Tense",
+          "optional": true
+         }
+        ],
+        "checkpoints": [
+         {
+          "id": "CP6",
+          "title": "Final Foundations Checkpoint: Listen and Pick",
+          "scope": "chapter"
+         }
+        ]
+       }
+      ],
+      "storybook": {
+       "id": "spanish-101-p2-story",
+       "title": "Ana's storybook",
+       "optional": true,
+       "unlockAfter": "course"
+      }
+     }
+    ]
+   },
+   {
+    "id": "spanish-102",
+    "lang": "es",
+    "title": "Building Blocks",
+    "group": "first-year",
+    "tier": "plus",
+    "status": "coming_soon",
+    "description": "Past tenses, reflexives, object pronouns and commands.",
+    "parts": [
+     {
+      "id": "spanish-102-p1",
+      "number": 1,
+      "title": "Building Blocks · Part 1",
+      "status": "coming_soon",
+      "chapters": []
+     },
+     {
+      "id": "spanish-102-p2",
+      "number": 2,
+      "title": "Building Blocks · Part 2",
+      "status": "coming_soon",
+      "chapters": []
+     }
+    ]
+   },
+   {
+    "id": "spanish-conversations",
+    "lang": "es",
+    "title": "Conversations",
+    "group": "second-year",
+    "tier": "pro",
+    "status": "coming_soon",
+    "description": "Telling stories and your first subjunctive.",
+    "parts": [
+     {
+      "id": "spanish-conversations-p1",
+      "number": 1,
+      "title": "Conversations · Part 1",
+      "status": "coming_soon",
+      "chapters": []
+     },
+     {
+      "id": "spanish-conversations-p2",
+      "number": 2,
+      "title": "Conversations · Part 2",
+      "status": "coming_soon",
+      "chapters": []
+     }
+    ]
+   },
+   {
+    "id": "spanish-express-yourself",
+    "lang": "es",
+    "title": "Express Yourself",
+    "group": "second-year",
+    "tier": "pro",
+    "status": "coming_soon",
+    "description": "Sharing opinions and saying 'if I could, I would'.",
+    "parts": [
+     {
+      "id": "spanish-express-yourself-p1",
+      "number": 1,
+      "title": "Express Yourself · Part 1",
+      "status": "coming_soon",
+      "chapters": []
+     },
+     {
+      "id": "spanish-express-yourself-p2",
+      "number": 2,
+      "title": "Express Yourself · Part 2",
+      "status": "coming_soon",
+      "chapters": []
+     }
+    ]
+   }
+  ]
+ }
 }
