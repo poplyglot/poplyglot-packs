@@ -102,14 +102,14 @@
   "version": 1,
   "groups": [
    {
-    "id": "first-year",
-    "title": "First-year Spanish",
+    "id": "beginner",
+    "title": "Beginner",
     "label": "Included in Poplyglot Plus",
     "tone": "plus"
    },
    {
-    "id": "second-year",
-    "title": "Second-year Spanish",
+    "id": "intermediate",
+    "title": "Intermediate",
     "label": "Coming later",
     "tone": "later"
    }
@@ -119,7 +119,7 @@
     "id": "spanish-101",
     "lang": "es",
     "title": "Foundations",
-    "group": "first-year",
+    "group": "beginner",
     "tier": "plus",
     "status": "live",
     "description": "Start speaking with everyday words and simple sentences.",
@@ -509,7 +509,7 @@
     "id": "spanish-102",
     "lang": "es",
     "title": "Building Blocks",
-    "group": "first-year",
+    "group": "beginner",
     "tier": "plus",
     "status": "coming_soon",
     "description": "Past tenses, reflexives, object pronouns and commands.",
@@ -534,7 +534,7 @@
     "id": "spanish-conversations",
     "lang": "es",
     "title": "Conversations",
-    "group": "second-year",
+    "group": "intermediate",
     "tier": "pro",
     "status": "coming_soon",
     "description": "Telling stories and your first subjunctive.",
@@ -559,7 +559,7 @@
     "id": "spanish-express-yourself",
     "lang": "es",
     "title": "Express Yourself",
-    "group": "second-year",
+    "group": "intermediate",
     "tier": "pro",
     "status": "coming_soon",
     "description": "Sharing opinions and saying 'if I could, I would'.",
