@@ -129,6 +129,39 @@
    },
    "desc": "Chapters 1 to 5. Daily routine, eating out, shopping, home and chores, and ser vs estar plus por vs para.",
    "path": "m-9ce76e2fa7bf4639/spanish-102-p1/v1/"
+  },
+  {
+   "id": "spanish-102-p2",
+   "lang": "es",
+   "course": "Building Blocks",
+   "courseId": "spanish-102",
+   "part": 2,
+   "title": "Building Blocks · Part 2",
+   "version": 1,
+   "free": false,
+   "chapters": [
+    "Chapter 6: Yesterday and Last Week",
+    "Chapter 7: Weekend and Trips",
+    "Chapter 8: When I Was Little",
+    "Chapter 9: At the Doctor",
+    "Chapter 10: Celebrations"
+   ],
+   "lessons": 20,
+   "checkpoints": 6,
+   "extras": 3,
+   "sizes": {
+    "core": 2080950,
+    "US/Aoede": 5784268,
+    "US/Kore": 6115300,
+    "US/Charon": 5857612,
+    "US/Orus": 5706436,
+    "ES/Aoede": 5560180,
+    "ES/Kore": 4347532,
+    "ES/Charon": 5947900,
+    "ES/Orus": 5298604
+   },
+   "desc": "Chapters 6 to 10. Preterite and imperfect, trips, childhood memories, health and celebrations. Plus Ana's past-tense storybook.",
+   "path": "m-9ce76e2fa7bf4639/spanish-102-p2/v1/"
   }
  ],
  "plusGateway": null,
@@ -751,8 +784,195 @@
       "id": "spanish-102-p2",
       "number": 2,
       "title": "Building Blocks · Part 2",
-      "status": "coming_soon",
-      "chapters": []
+      "status": "testers",
+      "chapters": [
+       {
+        "id": 6,
+        "title": "Yesterday and Last Week",
+        "access": "inherit",
+        "lessons": [
+         {
+          "id": "6.1",
+          "title": "Regular -ar Verbs in the Past"
+         },
+         {
+          "id": "6.2",
+          "title": "Regular -er and -ir Verbs in the Past"
+         },
+         {
+          "id": "6.3",
+          "title": "Spelling Changes in Yo (-car, -gar, -zar)"
+         },
+         {
+          "id": "6.4",
+          "title": "Telling What Happened in Order"
+         },
+         {
+          "id": "6.A",
+          "title": "Optional: Past-Tense Accent Traps",
+          "optional": true
+         }
+        ],
+        "checkpoints": [
+         {
+          "id": "CP6",
+          "title": "Chapter 6 Checkpoint",
+          "scope": "chapter"
+         }
+        ]
+       },
+       {
+        "id": 7,
+        "title": "Weekend and Trips",
+        "access": "inherit",
+        "lessons": [
+         {
+          "id": "7.1",
+          "title": "Went and Was: Ir, Ser, Dar, and Ver"
+         },
+         {
+          "id": "7.2",
+          "title": "The U-Stem Group: Tener, Estar, Poder, Poner, Saber"
+         },
+         {
+          "id": "7.3",
+          "title": "I-Stem and J-Stem Groups: Hacer, Venir, Querer, Decir, Traer"
+         },
+         {
+          "id": "7.4",
+          "title": "Third-Person Changes: Dormir, Pedir, Leer, Oír"
+         }
+        ],
+        "checkpoints": [
+         {
+          "id": "CP7",
+          "title": "Chapter 7 Checkpoint",
+          "scope": "chapter"
+         }
+        ]
+       },
+       {
+        "id": 8,
+        "title": "When I Was Little",
+        "access": "inherit",
+        "lessons": [
+         {
+          "id": "8.1",
+          "title": "Regular -ar Verbs in the Imperfect"
+         },
+         {
+          "id": "8.2",
+          "title": "Regular -er and -ir Verbs in the Imperfect"
+         },
+         {
+          "id": "8.3",
+          "title": "The Only Three Irregulars: Ser, Ir, Ver"
+         },
+         {
+          "id": "8.4",
+          "title": "Setting the Scene in the Past"
+         },
+         {
+          "id": "8.A",
+          "title": "Optional: Tell a Childhood Memory",
+          "optional": true
+         }
+        ],
+        "checkpoints": [
+         {
+          "id": "CP8",
+          "title": "Chapter 8 Checkpoint",
+          "scope": "chapter"
+         }
+        ]
+       },
+       {
+        "id": 9,
+        "title": "At the Doctor",
+        "access": "inherit",
+        "lessons": [
+         {
+          "id": "9.1",
+          "title": "Parts of the Body and Doler"
+         },
+         {
+          "id": "9.2",
+          "title": "Symptoms, Injuries, and at the Clinic"
+         },
+         {
+          "id": "9.3",
+          "title": "At the Pharmacy and Recovery"
+         },
+         {
+          "id": "9.4",
+          "title": "Preterite vs Imperfect: What Happened?"
+         }
+        ],
+        "checkpoints": [
+         {
+          "id": "CP9",
+          "title": "Chapter 9 Checkpoint",
+          "scope": "chapter"
+         }
+        ]
+       },
+       {
+        "id": 10,
+        "title": "Celebrations",
+        "access": "inherit",
+        "lessons": [
+         {
+          "id": "10.1",
+          "title": "Holidays and Life Milestones"
+         },
+         {
+          "id": "10.2",
+          "title": "Throwing a Party"
+         },
+         {
+          "id": "10.3",
+          "title": "Wishing Well and Reacting"
+         },
+         {
+          "id": "10.4",
+          "title": "Telling a Full Story in the Past"
+         },
+         {
+          "id": "10.A",
+          "title": "Optional: Building Blocks Warm-Up",
+          "optional": true
+         }
+        ],
+        "checkpoints": [
+         {
+          "id": "CP10",
+          "title": "Chapter 10 Checkpoint",
+          "scope": "chapter"
+         },
+         {
+          "id": "P2CP",
+          "title": "Final Building Blocks Test",
+          "scope": "part"
+         }
+        ]
+       }
+      ],
+      "version": 1,
+      "description": "Chapters 6 to 10. Preterite and imperfect, trips, childhood memories, health and celebrations. Plus Ana's past-tense storybook.",
+      "download": {
+       "path": "m-9ce76e2fa7bf4639/spanish-102-p2/v1/",
+       "sizes": {
+        "core": 2080950,
+        "US/Aoede": 5784268,
+        "US/Kore": 6115300,
+        "US/Charon": 5857612,
+        "US/Orus": 5706436,
+        "ES/Aoede": 5560180,
+        "ES/Kore": 4347532,
+        "ES/Charon": 5947900,
+        "ES/Orus": 5298604
+       }
+      }
      }
     ]
    },
