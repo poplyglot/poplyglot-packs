@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "languages": [
   {
    "id": "es",
@@ -43,29 +43,29 @@
    "course": "Foundations",
    "part": 1,
    "title": "Foundations · Part 1",
-   "version": 14,
+   "version": 15,
    "free": true,
    "chapters": [
     "Chapter 1: The Sounds of Spanish",
     "Chapter 2: ¡Hola! Meeting People",
     "Chapter 3: At School and My Week"
    ],
-   "lessons": 21,
+   "lessons": 23,
    "sizes": {
-    "core": 2902197,
-    "US/Aoede": 3514496,
-    "US/Kore": 3726656,
-    "US/Charon": 3521456,
-    "US/Orus": 3480176,
-    "ES/Aoede": 3451616,
-    "ES/Kore": 2789576,
-    "ES/Charon": 3671216,
-    "ES/Orus": 3286736
+    "core": 2910254,
+    "ES/Orus": 3433784,
+    "ES/Charon": 3858464,
+    "ES/Aoede": 3615824,
+    "ES/Kore": 2915144,
+    "US/Orus": 3640424,
+    "US/Charon": 3687944,
+    "US/Aoede": 3679904,
+    "US/Kore": 3923384
    },
    "desc": "Chapters 1 to 3. Sounds, meeting people, numbers, time, school and your week.",
-   "path": "spanish-101-p1/v14/",
+   "path": "spanish-101-p1/v15/",
    "checkpoints": 4,
-   "extras": 5
+   "extras": 3
   },
   {
    "id": "spanish-101-p2",
@@ -73,7 +73,7 @@
    "course": "Foundations",
    "part": 2,
    "title": "Foundations · Part 2",
-   "version": 5,
+   "version": 6,
    "free": false,
    "chapters": [
     "Chapter 4: Family and Describing People",
@@ -82,19 +82,20 @@
    ],
    "lessons": 24,
    "sizes": {
-    "core": 4248472,
-    "US/Aoede": 3219736,
-    "US/Kore": 3413656,
-    "US/Charon": 3265936,
-    "US/Orus": 3186976,
-    "ES/Aoede": 3105976,
-    "ES/Kore": 2523616,
-    "ES/Charon": 3250576,
-    "ES/Orus": 3016216
+    "core": 4315487,
+    "ES/Orus": 4751264,
+    "ES/Charon": 5205872,
+    "ES/Aoede": 4877336,
+    "ES/Kore": 3936032,
+    "US/Orus": 5008832,
+    "US/Charon": 5187272,
+    "US/Aoede": 5092016,
+    "US/Kore": 5410712
    },
    "desc": "Chapters 4 to 6. Family, free time, getting around, weather, feelings and trips. Plus Ana's storybook and the past-tense peek.",
    "checkpoints": 3,
-   "extras": 5
+   "extras": 5,
+   "path": "m-9ce76e2fa7bf4639/spanish-101-p2/v6/"
   }
  ],
  "plusGateway": null,
