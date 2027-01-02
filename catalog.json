@@ -43,7 +43,7 @@
    "course": "Foundations",
    "part": 1,
    "title": "Foundations · Part 1",
-   "version": 16,
+   "version": 17,
    "free": true,
    "chapters": [
     "Chapter 1: The Sounds of Spanish",
@@ -52,7 +52,7 @@
    ],
    "lessons": 23,
    "sizes": {
-    "core": 2910404,
+    "core": 2910614,
     "ES/Orus": 3433784,
     "ES/Charon": 3858464,
     "ES/Aoede": 3615824,
@@ -63,7 +63,7 @@
     "US/Kore": 3923384
    },
    "desc": "Chapters 1 to 3. Sounds, meeting people, numbers, time, school and your week.",
-   "path": "spanish-101-p1/v16/",
+   "path": "spanish-101-p1/v17/",
    "checkpoints": 4,
    "extras": 3
   },
@@ -73,7 +73,7 @@
    "course": "Foundations",
    "part": 2,
    "title": "Foundations · Part 2",
-   "version": 6,
+   "version": 7,
    "free": false,
    "chapters": [
     "Chapter 4: Family and Describing People",
@@ -82,7 +82,7 @@
    ],
    "lessons": 24,
    "sizes": {
-    "core": 4315487,
+    "core": 4315643,
     "ES/Orus": 4751264,
     "ES/Charon": 5205872,
     "ES/Aoede": 4877336,
@@ -95,7 +95,7 @@
    "desc": "Chapters 4 to 6. Family, free time, getting around, weather, feelings and trips. Plus Ana's storybook and the past-tense peek.",
    "checkpoints": 3,
    "extras": 5,
-   "path": "m-9ce76e2fa7bf4639/spanish-101-p2/v6/"
+   "path": "m-9ce76e2fa7bf4639/spanish-101-p2/v7/"
   },
   {
    "id": "spanish-102-p1",
@@ -104,7 +104,7 @@
    "courseId": "spanish-102",
    "part": 1,
    "title": "Building Blocks · Part 1",
-   "version": 1,
+   "version": 2,
    "free": false,
    "chapters": [
     "Chapter 1: My Day",
@@ -117,7 +117,7 @@
    "checkpoints": 6,
    "extras": 3,
    "sizes": {
-    "core": 452152,
+    "core": 452874,
     "US/Aoede": 5926088,
     "US/Kore": 6236168,
     "US/Charon": 5974688,
@@ -128,7 +128,7 @@
     "ES/Orus": 5541728
    },
    "desc": "Chapters 1 to 5. Daily routine, eating out, shopping, home and chores, and ser vs estar plus por vs para.",
-   "path": "m-9ce76e2fa7bf4639/spanish-102-p1/v1/"
+   "path": "m-9ce76e2fa7bf4639/spanish-102-p1/v2/"
   },
   {
    "id": "spanish-102-p2",
@@ -137,7 +137,7 @@
    "courseId": "spanish-102",
    "part": 2,
    "title": "Building Blocks · Part 2",
-   "version": 1,
+   "version": 2,
    "free": false,
    "chapters": [
     "Chapter 6: Yesterday and Last Week",
@@ -150,7 +150,7 @@
    "checkpoints": 6,
    "extras": 3,
    "sizes": {
-    "core": 2080950,
+    "core": 2081198,
     "US/Aoede": 5784268,
     "US/Kore": 6115300,
     "US/Charon": 5857612,
@@ -161,7 +161,7 @@
     "ES/Orus": 5298604
    },
    "desc": "Chapters 6 to 10. Preterite and imperfect, trips, childhood memories, health and celebrations. Plus Ana's past-tense storybook.",
-   "path": "m-9ce76e2fa7bf4639/spanish-102-p2/v1/"
+   "path": "m-9ce76e2fa7bf4639/spanish-102-p2/v2/"
   }
  ],
  "plusGateway": null,
@@ -197,11 +197,11 @@
       "title": "Foundations · Part 1",
       "status": "live",
       "description": "Chapters 1 to 3. Sounds, meeting people, numbers, time, school and your week.",
-      "version": 16,
+      "version": 17,
       "download": {
-       "path": "spanish-101-p1/v16/",
+       "path": "spanish-101-p1/v17/",
        "sizes": {
-        "core": 2910404,
+        "core": 2910614,
         "ES/Orus": 3433784,
         "ES/Charon": 3858464,
         "ES/Aoede": 3615824,
@@ -384,11 +384,11 @@
       "title": "Foundations · Part 2",
       "status": "live",
       "description": "Chapters 4 to 6. Family, free time, getting around, weather, feelings and trips. Plus Ana's storybook and the past-tense peek.",
-      "version": 6,
+      "version": 7,
       "download": {
-       "path": "m-9ce76e2fa7bf4639/spanish-101-p2/v6/",
+       "path": "m-9ce76e2fa7bf4639/spanish-101-p2/v7/",
        "sizes": {
-        "core": 4315487,
+        "core": 4315643,
         "ES/Orus": 4751264,
         "ES/Charon": 5205872,
         "ES/Aoede": 4877336,
@@ -763,12 +763,12 @@
         ]
        }
       ],
-      "version": 1,
+      "version": 2,
       "description": "Chapters 1 to 5. Daily routine, eating out, shopping, home and chores, and ser vs estar plus por vs para.",
       "download": {
-       "path": "m-9ce76e2fa7bf4639/spanish-102-p1/v1/",
+       "path": "m-9ce76e2fa7bf4639/spanish-102-p1/v2/",
        "sizes": {
-        "core": 452152,
+        "core": 452874,
         "US/Aoede": 5926088,
         "US/Kore": 6236168,
         "US/Charon": 5974688,
@@ -957,12 +957,12 @@
         ]
        }
       ],
-      "version": 1,
+      "version": 2,
       "description": "Chapters 6 to 10. Preterite and imperfect, trips, childhood memories, health and celebrations. Plus Ana's past-tense storybook.",
       "download": {
-       "path": "m-9ce76e2fa7bf4639/spanish-102-p2/v1/",
+       "path": "m-9ce76e2fa7bf4639/spanish-102-p2/v2/",
        "sizes": {
-        "core": 2080950,
+        "core": 2081198,
         "US/Aoede": 5784268,
         "US/Kore": 6115300,
         "US/Charon": 5857612,
